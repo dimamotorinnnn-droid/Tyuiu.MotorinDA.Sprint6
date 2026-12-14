@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.MotorinDA.Sprint6.Task3.V28.Lib\Tyuiu.MotorinDA.Sprint6.Task3.V28.Lib.csproj" />
+  </ItemGroup>
+</Project>
+
+
