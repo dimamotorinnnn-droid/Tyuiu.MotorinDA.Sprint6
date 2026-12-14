@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.MotorinDA.Sprint6.Task6.V19.Lib\Tyuiu.MotorinDA.Sprint6.Task6.V19.Lib.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="InPutFileTask6V19.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
+
+
+
+
+
