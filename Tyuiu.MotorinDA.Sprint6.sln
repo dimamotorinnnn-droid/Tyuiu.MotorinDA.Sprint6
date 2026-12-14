@@ -55,6 +55,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.MotorinDA.Sprint6.Tas
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.MotorinDA.Sprint6.Task7.V5.Test", "Tyuiu.MotorinDA.Sprint6.Task7.V5.Test\Tyuiu.MotorinDA.Sprint6.Task7.V5.Test.csproj", "{3A1AC41F-7023-4300-8953-AA45DB3ABC07}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.MotorinDA.Sprint6.TaskReview", "Tyuiu.MotorinDA.Sprint6.TaskReview\Tyuiu.MotorinDA.Sprint6.TaskReview.csproj", "{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -353,6 +355,18 @@ Global
 		{3A1AC41F-7023-4300-8953-AA45DB3ABC07}.Release|x64.Build.0 = Release|Any CPU
 		{3A1AC41F-7023-4300-8953-AA45DB3ABC07}.Release|x86.ActiveCfg = Release|Any CPU
 		{3A1AC41F-7023-4300-8953-AA45DB3ABC07}.Release|x86.Build.0 = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|x64.Build.0 = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Debug|x86.Build.0 = Debug|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|x64.ActiveCfg = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|x64.Build.0 = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|x86.ActiveCfg = Release|Any CPU
+		{D9F6DDB0-8ADA-4270-A01B-C3B06866E457}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
