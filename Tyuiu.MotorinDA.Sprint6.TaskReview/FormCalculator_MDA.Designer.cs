@@ -109,23 +109,17 @@ partial class FormCalculator_MDA
         buttonClear_MDA.Tag = "C";
         buttonClear_MDA.Dock = DockStyle.Fill;
         buttonClear_MDA.Margin = new Padding(4);
-        buttonClear_MDA.FlatStyle = FlatStyle.Flat;
-        buttonClear_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonClear_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonClear_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonClear_MDA.UseVisualStyleBackColor = true;
         buttonClear_MDA.TabIndex = 1;
         buttonClear_MDA.Click += CalculatorButton_Click;
 
         buttonBackspace_MDA.Name = "buttonBackspace_MDA";
-        buttonBackspace_MDA.Text = "⌫";
+        buttonBackspace_MDA.Text = "<";
         buttonBackspace_MDA.AccessibleName = "Удалить символ";
         buttonBackspace_MDA.Tag = "⌫";
         buttonBackspace_MDA.Dock = DockStyle.Fill;
         buttonBackspace_MDA.Margin = new Padding(4);
-        buttonBackspace_MDA.FlatStyle = FlatStyle.Flat;
-        buttonBackspace_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonBackspace_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonBackspace_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonBackspace_MDA.UseVisualStyleBackColor = true;
         buttonBackspace_MDA.TabIndex = 2;
         buttonBackspace_MDA.Click += CalculatorButton_Click;
 
@@ -135,10 +129,7 @@ partial class FormCalculator_MDA
         buttonPercent_MDA.Tag = "%";
         buttonPercent_MDA.Dock = DockStyle.Fill;
         buttonPercent_MDA.Margin = new Padding(4);
-        buttonPercent_MDA.FlatStyle = FlatStyle.Flat;
-        buttonPercent_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonPercent_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonPercent_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonPercent_MDA.UseVisualStyleBackColor = true;
         buttonPercent_MDA.TabIndex = 3;
         buttonPercent_MDA.Click += CalculatorButton_Click;
 
@@ -148,10 +139,7 @@ partial class FormCalculator_MDA
         buttonDivide_MDA.Tag = "÷";
         buttonDivide_MDA.Dock = DockStyle.Fill;
         buttonDivide_MDA.Margin = new Padding(4);
-        buttonDivide_MDA.FlatStyle = FlatStyle.Flat;
-        buttonDivide_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonDivide_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonDivide_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonDivide_MDA.UseVisualStyleBackColor = true;
         buttonDivide_MDA.TabIndex = 4;
         buttonDivide_MDA.Click += CalculatorButton_Click;
 
@@ -161,10 +149,7 @@ partial class FormCalculator_MDA
         buttonSeven_MDA.Tag = "7";
         buttonSeven_MDA.Dock = DockStyle.Fill;
         buttonSeven_MDA.Margin = new Padding(4);
-        buttonSeven_MDA.FlatStyle = FlatStyle.Flat;
-        buttonSeven_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonSeven_MDA.BackColor = Color.White;
-        buttonSeven_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonSeven_MDA.UseVisualStyleBackColor = true;
         buttonSeven_MDA.TabIndex = 5;
         buttonSeven_MDA.Click += CalculatorButton_Click;
 
@@ -174,10 +159,7 @@ partial class FormCalculator_MDA
         buttonEight_MDA.Tag = "8";
         buttonEight_MDA.Dock = DockStyle.Fill;
         buttonEight_MDA.Margin = new Padding(4);
-        buttonEight_MDA.FlatStyle = FlatStyle.Flat;
-        buttonEight_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonEight_MDA.BackColor = Color.White;
-        buttonEight_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonEight_MDA.UseVisualStyleBackColor = true;
         buttonEight_MDA.TabIndex = 6;
         buttonEight_MDA.Click += CalculatorButton_Click;
 
@@ -187,10 +169,7 @@ partial class FormCalculator_MDA
         buttonNine_MDA.Tag = "9";
         buttonNine_MDA.Dock = DockStyle.Fill;
         buttonNine_MDA.Margin = new Padding(4);
-        buttonNine_MDA.FlatStyle = FlatStyle.Flat;
-        buttonNine_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonNine_MDA.BackColor = Color.White;
-        buttonNine_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonNine_MDA.UseVisualStyleBackColor = true;
         buttonNine_MDA.TabIndex = 7;
         buttonNine_MDA.Click += CalculatorButton_Click;
 
@@ -200,10 +179,7 @@ partial class FormCalculator_MDA
         buttonMultiply_MDA.Tag = "×";
         buttonMultiply_MDA.Dock = DockStyle.Fill;
         buttonMultiply_MDA.Margin = new Padding(4);
-        buttonMultiply_MDA.FlatStyle = FlatStyle.Flat;
-        buttonMultiply_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonMultiply_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonMultiply_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonMultiply_MDA.UseVisualStyleBackColor = true;
         buttonMultiply_MDA.TabIndex = 8;
         buttonMultiply_MDA.Click += CalculatorButton_Click;
 
@@ -213,10 +189,7 @@ partial class FormCalculator_MDA
         buttonFour_MDA.Tag = "4";
         buttonFour_MDA.Dock = DockStyle.Fill;
         buttonFour_MDA.Margin = new Padding(4);
-        buttonFour_MDA.FlatStyle = FlatStyle.Flat;
-        buttonFour_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonFour_MDA.BackColor = Color.White;
-        buttonFour_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonFour_MDA.UseVisualStyleBackColor = true;
         buttonFour_MDA.TabIndex = 9;
         buttonFour_MDA.Click += CalculatorButton_Click;
 
@@ -226,10 +199,7 @@ partial class FormCalculator_MDA
         buttonFive_MDA.Tag = "5";
         buttonFive_MDA.Dock = DockStyle.Fill;
         buttonFive_MDA.Margin = new Padding(4);
-        buttonFive_MDA.FlatStyle = FlatStyle.Flat;
-        buttonFive_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonFive_MDA.BackColor = Color.White;
-        buttonFive_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonFive_MDA.UseVisualStyleBackColor = true;
         buttonFive_MDA.TabIndex = 10;
         buttonFive_MDA.Click += CalculatorButton_Click;
 
@@ -239,10 +209,7 @@ partial class FormCalculator_MDA
         buttonSix_MDA.Tag = "6";
         buttonSix_MDA.Dock = DockStyle.Fill;
         buttonSix_MDA.Margin = new Padding(4);
-        buttonSix_MDA.FlatStyle = FlatStyle.Flat;
-        buttonSix_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonSix_MDA.BackColor = Color.White;
-        buttonSix_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonSix_MDA.UseVisualStyleBackColor = true;
         buttonSix_MDA.TabIndex = 11;
         buttonSix_MDA.Click += CalculatorButton_Click;
 
@@ -252,10 +219,7 @@ partial class FormCalculator_MDA
         buttonSubtract_MDA.Tag = "−";
         buttonSubtract_MDA.Dock = DockStyle.Fill;
         buttonSubtract_MDA.Margin = new Padding(4);
-        buttonSubtract_MDA.FlatStyle = FlatStyle.Flat;
-        buttonSubtract_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonSubtract_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonSubtract_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonSubtract_MDA.UseVisualStyleBackColor = true;
         buttonSubtract_MDA.TabIndex = 12;
         buttonSubtract_MDA.Click += CalculatorButton_Click;
 
@@ -265,10 +229,7 @@ partial class FormCalculator_MDA
         buttonOne_MDA.Tag = "1";
         buttonOne_MDA.Dock = DockStyle.Fill;
         buttonOne_MDA.Margin = new Padding(4);
-        buttonOne_MDA.FlatStyle = FlatStyle.Flat;
-        buttonOne_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonOne_MDA.BackColor = Color.White;
-        buttonOne_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonOne_MDA.UseVisualStyleBackColor = true;
         buttonOne_MDA.TabIndex = 13;
         buttonOne_MDA.Click += CalculatorButton_Click;
 
@@ -278,10 +239,7 @@ partial class FormCalculator_MDA
         buttonTwo_MDA.Tag = "2";
         buttonTwo_MDA.Dock = DockStyle.Fill;
         buttonTwo_MDA.Margin = new Padding(4);
-        buttonTwo_MDA.FlatStyle = FlatStyle.Flat;
-        buttonTwo_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonTwo_MDA.BackColor = Color.White;
-        buttonTwo_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonTwo_MDA.UseVisualStyleBackColor = true;
         buttonTwo_MDA.TabIndex = 14;
         buttonTwo_MDA.Click += CalculatorButton_Click;
 
@@ -291,10 +249,7 @@ partial class FormCalculator_MDA
         buttonThree_MDA.Tag = "3";
         buttonThree_MDA.Dock = DockStyle.Fill;
         buttonThree_MDA.Margin = new Padding(4);
-        buttonThree_MDA.FlatStyle = FlatStyle.Flat;
-        buttonThree_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonThree_MDA.BackColor = Color.White;
-        buttonThree_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonThree_MDA.UseVisualStyleBackColor = true;
         buttonThree_MDA.TabIndex = 15;
         buttonThree_MDA.Click += CalculatorButton_Click;
 
@@ -304,10 +259,7 @@ partial class FormCalculator_MDA
         buttonAdd_MDA.Tag = "+";
         buttonAdd_MDA.Dock = DockStyle.Fill;
         buttonAdd_MDA.Margin = new Padding(4);
-        buttonAdd_MDA.FlatStyle = FlatStyle.Flat;
-        buttonAdd_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonAdd_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonAdd_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonAdd_MDA.UseVisualStyleBackColor = true;
         buttonAdd_MDA.TabIndex = 16;
         buttonAdd_MDA.Click += CalculatorButton_Click;
 
@@ -317,10 +269,7 @@ partial class FormCalculator_MDA
         buttonSign_MDA.Tag = "±";
         buttonSign_MDA.Dock = DockStyle.Fill;
         buttonSign_MDA.Margin = new Padding(4);
-        buttonSign_MDA.FlatStyle = FlatStyle.Flat;
-        buttonSign_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonSign_MDA.BackColor = Color.FromArgb(217, 232, 235);
-        buttonSign_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonSign_MDA.UseVisualStyleBackColor = true;
         buttonSign_MDA.TabIndex = 17;
         buttonSign_MDA.Click += CalculatorButton_Click;
 
@@ -330,10 +279,7 @@ partial class FormCalculator_MDA
         buttonZero_MDA.Tag = "0";
         buttonZero_MDA.Dock = DockStyle.Fill;
         buttonZero_MDA.Margin = new Padding(4);
-        buttonZero_MDA.FlatStyle = FlatStyle.Flat;
-        buttonZero_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonZero_MDA.BackColor = Color.White;
-        buttonZero_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonZero_MDA.UseVisualStyleBackColor = true;
         buttonZero_MDA.TabIndex = 18;
         buttonZero_MDA.Click += CalculatorButton_Click;
 
@@ -343,10 +289,7 @@ partial class FormCalculator_MDA
         buttonDecimal_MDA.Tag = ",";
         buttonDecimal_MDA.Dock = DockStyle.Fill;
         buttonDecimal_MDA.Margin = new Padding(4);
-        buttonDecimal_MDA.FlatStyle = FlatStyle.Flat;
-        buttonDecimal_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonDecimal_MDA.BackColor = Color.White;
-        buttonDecimal_MDA.ForeColor = Color.FromArgb(25, 42, 56);
+        buttonDecimal_MDA.UseVisualStyleBackColor = true;
         buttonDecimal_MDA.TabIndex = 19;
         buttonDecimal_MDA.Click += CalculatorButton_Click;
 
@@ -356,10 +299,7 @@ partial class FormCalculator_MDA
         buttonEquals_MDA.Tag = "=";
         buttonEquals_MDA.Dock = DockStyle.Fill;
         buttonEquals_MDA.Margin = new Padding(4);
-        buttonEquals_MDA.FlatStyle = FlatStyle.Flat;
-        buttonEquals_MDA.FlatAppearance.BorderColor = Color.FromArgb(182, 203, 208);
-        buttonEquals_MDA.BackColor = Color.FromArgb(0, 100, 105);
-        buttonEquals_MDA.ForeColor = Color.White;
+        buttonEquals_MDA.UseVisualStyleBackColor = true;
         buttonEquals_MDA.TabIndex = 20;
         buttonEquals_MDA.Click += CalculatorButton_Click;
 

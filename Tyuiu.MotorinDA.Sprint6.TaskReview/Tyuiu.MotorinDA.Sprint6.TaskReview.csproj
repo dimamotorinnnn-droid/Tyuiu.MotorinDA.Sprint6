@@ -7,6 +7,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="Tyuiu.MotorinDA.Sprint6.TaskReview.Test" />
     <Compile Update="FormCalculator_MDA.cs" SubType="Form" />
     <Compile Update="FormCalculator_MDA.Designer.cs" DependentUpon="FormCalculator_MDA.cs" />
   </ItemGroup>
