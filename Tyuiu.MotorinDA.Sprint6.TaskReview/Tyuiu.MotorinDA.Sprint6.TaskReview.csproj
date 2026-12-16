@@ -6,4 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="FormCalculator_MDA.cs" SubType="Form" />
+    <Compile Update="FormCalculator_MDA.Designer.cs" DependentUpon="FormCalculator_MDA.cs" />
+  </ItemGroup>
 </Project>
